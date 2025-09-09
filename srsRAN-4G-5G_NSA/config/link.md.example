@@ -1,0 +1,6 @@
+## Default config files
+https://github.com/srsran/srsRAN_4G/blob/master/srsenb/enb.conf.example
+https://github.com/srsran/srsRAN_4G/blob/master/srsenb/rb.conf.example
+https://github.com/srsran/srsRAN_4G/blob/master/srsenb/rr.conf.example
+https://github.com/srsran/srsRAN_4G/blob/master/srsenb/sib.conf.example
+https://github.com/srsran/srsRAN_4G/blob/master/srsenb/sib.conf.mbsfn.example

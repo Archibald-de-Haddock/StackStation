@@ -1,0 +1,3 @@
+[submodule "srsRAN-5G_SA/srsRAN_Project"]
+	path = srsRAN-5G_SA/srsRAN_Project
+	url = https://github.com/srsran/srsRAN_Project.git

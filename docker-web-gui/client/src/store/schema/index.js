@@ -1,0 +1,15 @@
+import stats from './stats.schema'
+import groups from './groups.schema'
+import container from './container.schema'
+import image from './image.schema'
+import cleanup from './cleanup.schema'
+import stackstation from './stackstation.schema'
+
+export default {
+  stats,
+  groups,
+  container,
+  image,
+  cleanup,
+  stackstation
+}
